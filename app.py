@@ -12,6 +12,8 @@ from classifier import classify_message
 from csv_loader import load_messages_csv, protect_for_spreadsheet
 from reply_generator import draft_reply
 
+import utils.transport
+import utils.session
 REQUIRED_COLUMNS = {"message_id", "message"}
 GENERATED_COLUMNS = ["intent", "priority", "reason", "draft_reply"]
 
